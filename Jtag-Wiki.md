@@ -1,0 +1,1 @@
+This Wiki is intended to contain more detailed information on the usage of the Jtag image tagging plugin.
