@@ -6,6 +6,9 @@ If such a folder does not exist, create one and move all your image folders ther
 Download the following [.project](.project) file and place it in the root folder.
 It is a minimal project file, allowing for a simple import in Eclipse.
 
+Download the following [file](defsAndSearches.jtag) and place it in the root folder.
+It is the skeleton for your [category definitions](Definition-file-syntax).
+
 # Importing the images project
 
 * start Eclipse (when using the installer, this is done automatically after successful installation)
@@ -19,3 +22,27 @@ It is a minimal project file, allowing for a simple import in Eclipse.
 
 The project should now be imported.
 You can rename it to your liking by right-clicking on the project and selecting `Refactor`->`Rename`.
+
+# Get to know the relevant views
+
+I recommend using the Jtag perspective as a starting point.
+It contains the views, you will most likely be needing.
+If you installed Jtag via the Eclipse installer, the perspective should be opened by default.
+Otherwise open the `Window` menu and choose `Perspective`->`Open Perspective`->`Other`, then select Jtag and click `OK`.
+
+On the left, you find the [Jtag Navigator](Jtag-Navigator) which is a tree view of your images project. 
+Use it for opening and closing folders, opening files, creating new jtag files etc.
+
+The top right is the editor area.
+If you open a [jtag file](Jtag-file-syntax) (e.g. by double-clicking it in the Jtag Navigator), the file will be opened here for editing.
+
+Below the editor area, you find the [Jtag Image View](Jtag-Image-View) which will show an image whenever one is selected on the left side.
+On the right the Outline and the Problems view are opened.
+
+The Outline view contains a tree structure of the jtag file currently edited.
+For the definition it is the tree of categories as well as the list of searches, for a regular jtag file a list of the files.
+
+The Problems view lists errors found in jtag files, e.g. if you used an undefined category, or if files in a folder have do description.
+Double-clicking on an entry in the list will open the file containing the error.
+
+If you accidentally closed a view and want to restore the orignial perspective layout, right-click on the perspective name in the top-right corner and choose `Reset` or open the `Window` menu and choose `Perspective`->`Reset Perspective`.
