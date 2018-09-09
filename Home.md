@@ -7,12 +7,14 @@ Why do I spend time on creating a system for tagging images when there are so ma
 * I want to be able to search for photos.
 * I did not look at any of the existing software.
 
-## Simplifying assumptions
+# Simplifying assumptions
 
 I keep all my photos in a single folder (with a sub-folder structure of course).
 This makes backups so much easier.
 
-For Jtag, this folder is turned into a single project where all the interesting things happen. The basic idea is to have a single definition file (which categories can be assigned to a photo) and a single file per folder holding all the date for the files within this folder.
+For Jtag, this folder is turned into a single project where all the interesting things happen.
+The basic idea is to have a single definition file (which categories can be assigned to a photo) and a single file per folder holding all the data for the files within this folder.
 
 To keep the syntax simple, the character range for categories, tags etc. is limited.
-Titles and descriptions are put into quotation marks, anyway, so you can use whatever language you want. File names can be put quotation marks if needed.
+Titles and descriptions are put into quotation marks, anyway, so you can use whatever language you want.
+File names can be put quotation marks if needed.
