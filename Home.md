@@ -18,3 +18,5 @@ The basic idea is to have a single definition file (which categories can be assi
 To keep the syntax simple, the character range for categories, tags etc. is limited.
 Titles and descriptions are put into quotation marks, anyway, so you can use whatever language you want.
 File names can be put quotation marks if needed.
+
+File names (excluding file extension) within a folder are assumed to be unique, i.e. it will not be possible to describe both `image.jpg` and `image.gif`. 
