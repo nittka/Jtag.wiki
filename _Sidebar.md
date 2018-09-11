@@ -2,10 +2,16 @@
 * Installation
   * [Installing Eclipse](Installing-Eclipse)
   * [Workspace setup](Workspace-setup)
-* Features
+* Jtag language
   * [Definition file](Definition-file-syntax)
   * [Jtag file](Jtag-file-syntax)
-  * Search
+* Features
   * [Navigator](Jtag-Navigator)
   * [Image View](Jtag-Image-View)
+  * Search
+  * Code completion
+  * Validation
+  * Further Editor features
 * Tips and Tricks
+  * Jtag usage
+  * Eclipse

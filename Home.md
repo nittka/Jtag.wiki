@@ -1,3 +1,12 @@
+This Wiki was started when Jtag 1.0.1 was published.
+The documentation is far from finished.
+In order to indicate which topics will be covered, I will prepare the pages and their structure and insert TODOs — as a reminder for me and a hint that something is definitely missing for you.
+
+I intend to keep the Wiki in synch with the latest released version **only**.
+Removed features or obsolete syntax will not be kept documented, so make sure you have the latest Jtag version installed.
+
+# Why
+
 Why do I spend time on creating a system for tagging images when there are so many existing ones?
 * I like text based data.
   * It is still usable even if the underlying program is gone.

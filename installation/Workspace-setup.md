@@ -20,6 +20,8 @@ It is the skeleton for your [category definitions](Definition-file-syntax).
 * make sure the option `copy projet into workspace` is **not** checked
 * click `Finish`
 
+TODO screenshots
+
 The project should now be imported.
 You can rename it to your liking by right-clicking on the project and selecting `Refactor`->`Rename`.
 
@@ -29,6 +31,8 @@ I recommend using the Jtag perspective as a starting point.
 It contains the views, you will most likely be needing.
 If you installed Jtag via the Eclipse installer, the perspective should be opened by default.
 Otherwise open the `Window` menu and choose `Perspective`->`Open Perspective`->`Other`, then select Jtag and click `OK`.
+
+TODO screenshot
 
 On the left, you find the [Jtag Navigator](Jtag-Navigator) which is a tree view of your images project. 
 Use it for opening and closing folders, opening files, creating new jtag files etc.

@@ -11,14 +11,14 @@ The simplest way to use Jtag is installing it via the [Eclipse Installer](https:
 
 * download it
 * start it
-* switch to the advanced mode (in the menu in the top right corner)
+* switch to the advanced mode (in the menu in the top right corner TODO screenshot?)
 * choose any Product you like (Eclipse Platform will do, but Eclipse Standard may be better, if you want Git for versioning your jtag files)
 * go to the next page (Projects)
-* add a user project by clicking on the green plus in the top right
+* add a user project by clicking on the green plus in the top right (TODO screenshot)
 * Copy the following into the field `Resource URIs`: [https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup](https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup) and click `OK`. This has to be done only once, in case you want to install Jtag again at a later time.
 * select the now existing Jtag entry
 * go to the next page (Variables)
-* fill all the fields (I will write more on that later)
+* fill all the fields (TODO screenshot and variable explanations)
 * go to the next page (Confirmation) and click `Finish`
 
 The installation should now start and open your Jtag Eclipse at the end.
