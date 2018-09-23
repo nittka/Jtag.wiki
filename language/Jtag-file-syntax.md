@@ -1,0 +1,100 @@
+For each folder you can define a Jtag file which holds the data for all the files directly located in that folder.
+Subfolders need their own Jtag file.
+To create such a file, you select the folder in the [Jtag Navigator](Jtag-Navigor), open the context menu (right-click) and choose `New`->`Jtag file`.
+This will open a dialog suggesting a name for the file, which you may alter.
+After clicking `Finish` the file is created and opened for editing.
+
+The wizard will prepare minimal entries for all files in the folder.
+All of them will have the `quickfix` tag.
+This will help you find files which you have not edited, yet.
+Once you are done with a description, simply remove the tag.
+
+The wizard will also try to determine the date from exif-data.
+If no date could be determined, a `nodate` tag will be added.
+This will help you find files for which you have to enter the date yourself.
+If you did so or do not want or need a date for the file, simply remove the tag.
+
+# Simple file entry
+
+Each Jtag file starts with a header.
+The keyword `folder` is followed by a short description of the folder content in double quotes.
+Further header options are covered later.
+
+The minimal entry for a single file is the file name.
+A full stop marks the end of each file entry.
+If a file name contains non-standard characters, simply put it in double quotes.
+If the entries are prepared by the new file wizard, or a quickfix, this should automatically be done.
+An `mismatched input` error at a file name position hints that you need to put it in double quotes.
+```
+folder "birthday party 2014"
+
+IMG_9924.jpg.
+"strange file name (5).jpg".
+```
+
+All the other meta data is optional:
+* date (format: yyyy-MM-dd)
+* title (short)
+* categories
+* tags
+* description (longer)
+
+But the more data you provide, the more can be searched for.
+Searching the file name with text search only will not be rewarding.
+
+```
+//a file with only a date
+IMG_1427.jpg 2013-07-24.
+
+//a file with only a title
+funny.png "me with odd socks".
+
+PIC_7243.jpg 2001-03-11 "My 10th birthday".
+```
+
+# Categories
+
+After file name, optional date and title, you enumerate the categories describing the file best.
+In contrast to tags, categories must be defined in the [definition file](Definition-file-syntax) before they can be used.
+
+```
+IMG_1427.jpg
+person: mom, son;
+place: home;
+.
+```
+
+You may provide as many categories per type as you want.
+They are separated by comma.
+Using code completion, possible types or categories within types are proposed.
+A `could not resolve reference` error indicates that a category type is not defined or the category belongs to a different type.
+Again you can use code completion to see the acceptable values. 
+
+# Tags
+
+Tags are defined simply by using them in a file description.
+
+```
+PIC-01.jpg
+tags: someTag, someOtherTag
+.
+```
+
+Tags are case sensitive and have a restricted syntax (basically ascii letters).
+You can assign several tags.
+As categories they are separated by comma.
+
+A full image description entry may look as follows
+```
+IMG_0824.jpg 2016-07-21 "Happy family"
+person: mom, son, daughter;
+place: away;
+tags: dayTrip, nature
+description "Picknick on the way back."
+.
+```
+# Jtag file header
+TODO 
+* description not included in search
+* ignore, 
+* categories, tags applying to *all* files

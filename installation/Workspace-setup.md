@@ -1,12 +1,12 @@
 # Preparing your images folder
 
-As indicated before, there is supposed to be a single folder which contains all images (possibly in further subfolders).
+As indicated in the introduction, there is supposed to be a single folder which contains all images (possibly in further subfolders).
 If such a folder does not exist, create one and move all your image folders there.
 
 Download the following [.project](.project) file and place it in the root folder.
 It is a minimal project file, allowing for a simple import in Eclipse.
 
-Download the following [file](defsAndSearches.jtag) and place it in the root folder.
+Download the following [file](categories.jtag) and place it in the root folder.
 It is the skeleton for your [category definitions](Definition-file-syntax).
 
 # Importing the images project
@@ -30,7 +30,7 @@ You can rename it to your liking by right-clicking on the project and selecting 
 I recommend using the Jtag perspective as a starting point.
 It contains the views, you will most likely be needing.
 If you installed Jtag via the Eclipse installer, the perspective should be opened by default.
-Otherwise open the `Window` menu and choose `Perspective`->`Open Perspective`->`Other`, then select Jtag and click `OK`.
+Otherwise open the `Window` menu and choose `Perspective`->`Open Perspective`->`Other`, then select `Jtag` and click `OK`.
 
 TODO screenshot
 
@@ -44,7 +44,7 @@ Below the editor area, you find the [Jtag Image View](Jtag-Image-View) which wil
 On the right the Outline and the Problems view are opened.
 
 The Outline view contains a tree structure of the jtag file currently edited.
-For the definition it is the tree of categories as well as the list of searches, for a regular jtag file a list of the files.
+For the definition it is the tree of categories, for a regular jtag file a list of the files, and for a search file the list of searches.
 
 The Problems view lists errors found in jtag files, e.g. if you used an undefined category, or if files in a folder have do description.
 Double-clicking on an entry in the list will open the file containing the error.

@@ -1,0 +1,5 @@
+//define your category types 
+categoriesFor categoryType {
+	category1,
+	category2
+}
