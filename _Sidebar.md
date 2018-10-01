@@ -2,7 +2,7 @@
 * Installation
   * [Installing Eclipse](Installing-Eclipse)
   * [Workspace setup](Workspace-setup)
-* [Jtag language](General-syntax.md)
+* [Jtag language](General-syntax)
   * [Definition file](Definition-file-syntax)
   * [Jtag file](Jtag-file-syntax)
   * [Search file](Search-file-syntax)
