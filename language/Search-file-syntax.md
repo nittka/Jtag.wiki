@@ -17,6 +17,7 @@ search tag boring
 
 You can search in texts (title, description, file names), tags, categories and dates.
 The following example contains simple searches, one for each of these.
+Note that the text search does *not* include the folder description.
 ```
 search text "at the sea"
 search tag cool

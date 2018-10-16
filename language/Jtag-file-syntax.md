@@ -94,7 +94,25 @@ description "Picknick on the way back."
 .
 ```
 # Jtag file header
-TODO 
-* description not included in search
-* ignore, 
-* categories, tags applying to *all* files
+As stated before, the minimal file header is `folder` followed by a brief description of the folder content — for you.
+This description is not processed anywhere else.
+
+By default, Jtag will complain if there is no description for a particular file.
+With an optional ignore-list you can exclude files from being marked as needing a description.
+The ignore can be a single file (file name) or a pattern.
+The standard case will be files with a particular file extension.
+
+```
+folder "Greg's wedding"
+ignore: "IMG_1324.jpg", "*.txt, "*.pdf"
+```
+
+If all files of the folder share the same tag or the same category, you can declare those globally in the folder header.
+When later searching for those categories or tags, all files within the folder will be found.
+
+```
+folder "Greg's wedding"
+place: home;
+occasion: wedding;
+tags: niceWeather
+```
