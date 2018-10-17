@@ -32,6 +32,7 @@ The `Preferences` entry is a short cut for opening the [Jtag preference page](Pr
 There are three entries that are specific to Jtag.
 `Jtag search` starts the search as described [here](Search-file-syntax#Executing-a-search).
 `Show on map` checks all files described in the current jtag file for GPS-information and presents the result on a map.
+An internet connection is required for this feature as well as enabled JavaScript.
 
 `Copy used tags` copies all used tags and the usage count to the clipboard.
 You can then paste the result to a text file and check how often you used which tags.

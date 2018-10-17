@@ -28,3 +28,4 @@ The `New jtag file` wizard is useful because it creates initial description entr
 
 On an arbitrary selection in the navigator you can invoke the `Show on map` command from the context menu.
 It will check all selected files and files within selected folders for GPS information and open a browser showing a map with markers where the pictures where taken.
+An internet connection is required for this feature as well as enabled JavaScript.
