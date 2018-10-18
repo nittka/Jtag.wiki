@@ -7,7 +7,7 @@ After clicking `Finish` the file is created and opened for editing.
 # Basic search syntax
 
 At this point, only the basic search syntax will be presented.
-More complex examples will follow [later](Search).
+More information and examples will follow [later](Search).
 
 Each search starts with the keyword `seach`.
 A simple search for files tagged with "boring" will look as follows.
@@ -59,23 +59,6 @@ search category person:dad && category person:mom
 
 search category person:mom || category person:son
 ```
-
-There are two modifiers for category searches `orAbove` and `orBelow`.
-These cause assigned categories to match if they are above or below the category specified in the search.
-
-```
-search category person:parents orBelow
-```
-Without the modifier, only files with the category `parents` will be found.
-Those with `mom` or `dad` would not match, with the modifier they match because the two are sub-categories of `parents`.
-
-```
-search category person:son orAbove
-```
-Without the modifier, only files with the category `son` will be found.
-With the modifier, files with the category `children` will be found as well, because `son` is a sub-category of `children`.
-
-The nesting may be deeper, both modifiers apply to the full tree, not just the next level up or down.
 
 ## Date search
 
@@ -142,43 +125,17 @@ search date from ?-12-24 to ?-12-31 || date from ?-01-01 to ?-01-06
 search date from ?-09-? to ?-03-?
 ```
 
-## Restricting folders to search
-
-There may be cases where you want to exclude search results found in particular folders.
-Example: You have a folder (with many subfolders) for pictures of your kid.
-So basically all of them have the category `person:daughter`.
-If you want to know what *other* pictures with your daughter there are, tag or category search will help only, if you used specific tags or categories for (all) pictures in that folder.
-Ignoring folders for search are a better option.
-```
-search category person:daughter
-ignore "/Clair/", "/ClairScanned/"
-```
-Potential matches in the folders Clair and ClairScanned (and their subfolders) will be ignored. 
-The ignore patterns are not allowed to contain wild cards.
-The idea really is to ignore specific folders.
-
-These ignore patterns are taken into account only for the search you execute.
-Ignore patterns on a named search you reuse are ignored.
-
-```
-search named dad category person:dad
-ignore "/vacations/"
-
-search reuse dad && category person:mom
-```
-Executing the second search, pictures with mom and dad in the vacations folder will be found.
-The ignore has an effect only when executing the first search directly.
-If you define ignores for a named search a corresponding warning will be show in the search file
-
 ## Executing a search
 
 After you have written down the search you place the cursor somewhere within the search and press `Alt-x`.
 Alternatively, you open the context menu (right-click) and choose `Jtag search`. 
 
 After executing the search, the search results are shown in the Search view.
-In addition a browser is opened with a page showing all the images.
+In addition, a browser is opened with a page showing all the images.
 You can turn off this feature on the [Jtag preference page](Preference-page).
 Right-click in the Jtag editor, choose `Preferences...`.
 This should open the root page, where you can uncheck the option `open browser for Jtag search results`.
 
-The search results are grouped by jtag file (i.e. by folder). Double-clicking on an entry opens the file at the point where the image is described.
+The search results are grouped by jtag file (i.e. by folder).
+When selecting an entry the corresponding image is shown in the [Jtag Image View](Jtag-Image-View) if possible.
+Double-clicking on an entry opens the file at the point where the image is described.
