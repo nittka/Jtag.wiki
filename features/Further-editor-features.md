@@ -11,7 +11,7 @@ When referencing a named search (`reuse aSeach`) pressing `F3` on the name will 
 When located on a file name in the Jtag file, `F3` causes to the corresponding file to be opened.
 Depending on the current configuration the internal or external editor is opened.
 I recommend defining your favourite editor for the file extensions of the files you describe.
-To do so, you can select a file in the `Jtag Navigator` open the context menu and select `Open With` and the `Other`.
+To do so, you can select a file in the [Jtag Navigator](Jtag-Navigator), open the context menu and select `Open With` and the `Other`.
 This opens a dialog for selecting an internal or external editor.
 At the bottom you can select a checkbox telling Eclipse to use this editor for all files with this file extension.
 
@@ -22,7 +22,7 @@ You will get results for category types and categories in the definition file as
 Invoking the action on the name will open the Search view with a (possibly empty) tree of search results.
 You can open a search result by pressing `Return`or double-clicking an entry in the Search view.
 
-The [Jtag search](Search-file-syntax) is more expressive that Find references when searching for categories as you can combine several search criteria.
+The [Jtag search](Search-file-syntax) is more expressive than `Find references` when searching for categories as you can combine several search criteria.
 
 # Context menu elements
 

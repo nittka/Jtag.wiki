@@ -27,7 +27,7 @@ Keywords like `categoriesFor`, `folder` or `search` are used for structuring the
 They are highlighed as well (red-brown).
 Strings which may contain arbitrary characters are surrounded by double quotes and are generally highlighted blue.
 They are used for file titles and descriptions.
-You can change the colors and fonts on the [Jtag preference page](Preference-page).
+You can change the colors and fonts on the [Jtag preference page](Preference-page#syntax-coloring).
 
 At any point in a jtag file you may invoke [code completion](Code-completion) by pressing `ctrl-space`.
 Depending on the context you get several proposals of how to go on or what input is expected next.

@@ -1,6 +1,6 @@
 You can define one or more search files which contain the searches you can perform.
 I recommend placing them in the root folder next to the definitions file.
-To create a search file, you select the folder in the [Jtag Navigator](Jtag-Navigor), open the context menu (right-click) and choose `New`->`Jtag search file`.
+To create a search file, you select the folder in the [Jtag Navigator](Jtag-Navigator), open the context menu (right-click) and choose `New`->`Jtag search file`.
 This will open a dialog suggesting a name for the file, which you may alter.
 After clicking `Finish` the file is created and opened for editing.
 
@@ -132,7 +132,7 @@ Alternatively, you open the context menu (right-click) and choose `Jtag search`.
 
 After executing the search, the search results are shown in the Search view.
 In addition, a browser is opened with a page showing all the images.
-You can turn off this feature on the [Jtag preference page](Preference-page).
+You can turn off this feature on the [Jtag preference page](Preference-page#root-page).
 Right-click in the Jtag editor, choose `Preferences...`.
 This should open the root page, where you can uncheck the option `open browser for Jtag search results`.
 

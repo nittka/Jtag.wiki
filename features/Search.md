@@ -50,7 +50,7 @@ If you define ignores for a named search a corresponding warning will be show in
 # Open on map
 
 If you have many pictures with GPS-information you can view the search results on a map.
-This option is disabled by default and can be enabled on the [Jtag preference page](Preference-page).
+This option is disabled by default and can be enabled on the [Jtag preference page](Preference-page#root-page).
 
 Note that search results without GPS-information will not be shown at all on the map.
 

@@ -3,10 +3,10 @@
 As indicated in the introduction, there is supposed to be a single folder which contains all images (possibly in further subfolders).
 If such a folder does not exist, create one and move all your image folders there.
 
-Download the following [.project](.project) file and place it in the root folder.
+Download the following [.project](https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/.project) file and place it in the root folder.
 It is a minimal project file, allowing for a simple import in Eclipse.
 
-Download the following [file](categories.jtag) and place it in the root folder.
+Download the following [file](https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/categories.jtag) and place it in the root folder.
 It is the skeleton for your [category definitions](Definition-file-syntax).
 
 # Importing the images project
