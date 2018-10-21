@@ -15,5 +15,5 @@
   * [Preference page](Preference-page)
   * [Further Editor features](Further-editor-features)
 * Tips and Tricks
-  * Jtag usage
-  * Eclipse
+  * [Jtag usage](Jtag-usage-hints)
+  * [Eclipse](Eclipse-usage-hints)

@@ -13,17 +13,25 @@ The simplest way to use Jtag is installing it via the [Eclipse Installer](https:
 
 * download it
 * start it
-* switch to the advanced mode (in the menu in the top right corner TODO screenshot?)
+* switch to the advanced mode (in the menu in the top right corner [[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/advanced_mode_menu.JPG|title=Eclipse Installer menu]])
 * choose any Product you like (Eclipse Platform will do, but Eclipse Standard may be better, if you want Git for versioning your jtag files)
 * go to the next page (Projects)
-* add a user project by clicking on the green plus in the top right (TODO screenshot)
-* Copy the following into the field `Resource URIs`: [https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup](https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup) and click `OK`. This has to be done only once, in case you want to install Jtag again at a later time.
-* select the now existing `Jtag` entry (if you chose an Eclipse before Oxygen, you cannot use the Release stream, choose the stream `Eclipse before Oxygen`)
-* go to the next page (Variables)
-* fill all the fields (TODO screenshot and variable explanations)
-* go to the next page (Confirmation) and click `Finish`
+* add a user project by clicking on the green plus in the top right ([[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/oomph_add_project.JPG|title=add project]])
+* Select the `Gihub Projects` catalog and copy the following into the field `Resource URIs`: [https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup](https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup) and click `OK`.
+This has to be done only once, in case you want to install Jtag again at a later time.
+* select the now existing `Jtag` entry from `Github Projects` -> `<User>` (if you chose an Eclipse before Oxygen, you cannot use the Release stream, choose the stream `Eclipse before Oxygen`)
+* go to the next page (Variables) and fill out all the fields
 
-The installation should now start and open your Jtag Eclipse at the end.
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/oomph_variables.JPG|title=variable page]]
+
+* go to the next page (Confirmation) and click `Finish` — the installation should now start and open your Jtag Eclipse at the end.
+
+
+For the variable page, I recommend the installation location rule `Install in a uniquely-named folder within the root installation folder`.
+Using this rule all installations will be made in the folder you choose for the variable `Root install folder` within a subfolder (`Installation folder name`).
+As workspace location name, I recommend `Located in a folder 'ws' within the installation folder`.
+That way, the installed Eclipse and its workspace will be located next to each other.
+The target platform should not matter for Jtag, so choose the same version as for the product.
 
 # Update site
 

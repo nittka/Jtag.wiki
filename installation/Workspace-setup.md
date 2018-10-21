@@ -14,25 +14,32 @@ It is the skeleton for your [category definitions](Definition-file-syntax).
 * start Eclipse (when using the installer, this is done automatically after successful installation)
 * possibly close the Welcome view
 * open the `File` menu and choose `Import`
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/ws_import_project.JPG|title=import project into workspace]]
+
 * in the import dialog, choose `General`-> `Existing Existing Projects into Workspace` and click `Next`
 * browse to the image folder location and click `OK`
 * in the `Projects` area you should now see `MyJtagProject` which should be checked
 * make sure the option `copy projet into workspace` is **not** checked
-* click `Finish`
 
-TODO screenshots
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/ws_import_project2.JPG|title=import project into workspace]]
+
+* click `Finish`
 
 The project should now be imported.
 You can rename it to your liking by right-clicking on the project and selecting `Refactor`->`Rename`.
 
 # Get to know the relevant views
 
-I recommend using the Jtag perspective as a starting point.
-It contains the views, you will most likely be needing.
-If you installed Jtag via the Eclipse installer, the perspective should be opened by default.
+If you installed Jtag via the Eclipse installer, the Jtag perspective should be opened by default.
 Otherwise open the `Window` menu and choose `Perspective`->`Open Perspective`->`Other`, then select `Jtag` and click `OK`.
 
-TODO screenshot
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/open_perspective.jpg|title=open Jtag perspective]]
+
+I recommend using the Jtag perspective as a starting point.
+It contains the views, you will most likely be needing.
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/perspective.jpg|title=Jtag perspective]]
 
 On the left, you find the [Jtag Navigator](Jtag-Navigator) which is a tree view of your images project. 
 Use it for opening and closing folders, opening files, creating new jtag files etc.
