@@ -7,15 +7,20 @@ If a single image file is selected, a preview is shown in the [Jtag Image View](
 There are two important possibilities for controlling the controlling the content of the view — filters and sorting.
 The view menu (triangle pointing down in the upper right corner) contains the entry `Customize View ...`.
 
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/navigator_menu.jpg|title=Jtag navigator menu]]
+
 In the `Filters` tab you can toggle `non jtag files`.
 When this option is activated, only files with the jtag-extension will be shown.
 This may help you to identify folders which do not have a description, yet.
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/navigator_filter.JPG|title=Jtag navigator filters]]
+
 
 In the `Content` tab you can toggle `Sort: jtag files first`.
 When this option is activated, the folder content is sorted as follows: subfolders first, then jtag-files, then the rest.
 Sorting within the categories is by name.
 
-TODO screenshot?
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/navigator_content.JPG|title=Jtag navigator sorting]]
 
 You can use the default features of closing projects and hiding closed projects or working sets if you want to focus on the Jtag-project.
 
@@ -23,6 +28,8 @@ You can use the default features of closing projects and hiding closed projects 
 
 When a single folder is selected, the `New` entry in the context menu will contain short cuts for creating a jtag and a jtag search file.
 The `New jtag file` wizard is useful because it creates initial description entries for all files within the folder (including the date a picture was taken in case the information is available).
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/newFileWizard.jpg|title=new file wizard]]
 
 # Show on map
 
