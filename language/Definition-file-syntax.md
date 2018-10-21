@@ -2,6 +2,8 @@ There must be exactly one definition file.
 I recommend placing it in the project root.
 It contains the definitions of the categories you want to assign to your photos.
 
+The remarks regarding the [general syntax](General-syntax) apply.
+
 # Category definitions
 
 Categories and tags are two ways for adding searchable labels to a file.

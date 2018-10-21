@@ -4,6 +4,8 @@ To create a search file, you select the folder in the [Jtag Navigator](Jtag-Navi
 This will open a dialog suggesting a name for the file, which you may alter.
 After clicking `Finish` the file is created and opened for editing.
 
+The remarks regarding the [general syntax](General-syntax) apply.
+
 # Basic search syntax
 
 At this point, only the basic search syntax will be presented.

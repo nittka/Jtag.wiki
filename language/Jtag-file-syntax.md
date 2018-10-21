@@ -14,6 +14,8 @@ If no date could be determined, a `nodate` tag will be added.
 This will help you find files for which you have to enter the date yourself.
 If you did so or do not want or need a date for the file, simply remove the tag.
 
+The remarks regarding the [general syntax](General-syntax) apply.
+
 # Simple file entry
 
 Each Jtag file starts with a header.
