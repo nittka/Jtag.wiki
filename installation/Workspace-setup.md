@@ -47,7 +47,7 @@ Use it for opening and closing folders, opening files, creating new jtag files e
 The top right is the editor area.
 If you open a [jtag file](Jtag-file-syntax) (e.g. by double-clicking it in the Jtag Navigator), the file will be opened here for editing.
 
-Below the editor area, you find the [Jtag Image View](Jtag-Image-View) which will show an image whenever one is selected on the left side.
+Below the editor area on the left, you find the [Jtag Image View](Jtag-Image-View) which will show an image whenever one is selected.
 On the right the Outline and the Problems view are opened.
 
 The Outline view contains a tree structure of the jtag file currently edited.

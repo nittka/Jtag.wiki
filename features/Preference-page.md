@@ -3,8 +3,6 @@ You can open the Jtag preference page from the `Window` menu selecting the `Pref
 Alternatively, the context menu of in the Jtag editor has a preferences entry.
 It will open the same dialog but already filter the tree.
 
-The Jtag preferences
-
 # Root page
 
 The Jtag preference root page contains three toggles.

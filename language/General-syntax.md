@@ -1,5 +1,5 @@
 The file extension `jtag` indicates the file contains relevant information — category definitions, file descriptions or searches.
-By default the `Jtag` editor is associated with files havint this extension.
+By default the `Jtag` editor is associated with files having this extension.
 The editor comes with all the Xtext goodies — syntax highlighting, code completion, validation, outline view etc.
 
 In all those files you can write comments which are ignored during processing.

@@ -27,10 +27,9 @@ This has to be done only once, in case you want to install Jtag again at a later
 * go to the next page (Confirmation) and click `Finish` — the installation should now start and open your Jtag Eclipse at the end.
 
 
-For the variable page, I recommend the installation location rule `Install in a uniquely-named folder within the root installation folder`.
-Using this rule all installations will be made in the folder you choose for the variable `Root install folder` within a subfolder (`Installation folder name`).
-As workspace location name, I recommend `Located in a folder 'ws' within the installation folder`.
-That way, the installed Eclipse and its workspace will be located next to each other.
+For the variable page, I recommend using the rules from the above screenshot.
+The installation location rule `Install in a uniquely-named folder within the root installation folder` will cause all installations to be placed in the folder you choose for the variable `Root install folder` within a subfolder (`Installation folder name`).
+The workspace location rule `Located in a folder 'ws' within the installation folder` will cause the workspace to be located next to the corrensponding installation.
 The target platform should not matter for Jtag, so choose the same version as for the product.
 
 # Update site
