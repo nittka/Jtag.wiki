@@ -7,6 +7,8 @@ It will open the same dialog but already filter the tree.
 
 The Jtag preference root page contains three toggles.
 
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/preference_root.jpg|title=Jtag preference page]]
+
 The first controls whether file entries are folded on opening a jtag file.
 The second causes a web browser to open when executing the Jtag search.
 All the search result images will be presented, giving a quick overview.

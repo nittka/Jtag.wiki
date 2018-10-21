@@ -30,6 +30,9 @@ From the editor context menu you can invoke `Open declaration` and `Find referen
 The `Preferences` entry is a short cut for opening the [Jtag preference page](Preference-page).
 
 There are three entries that are specific to Jtag.
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/editor_contextmenu.jpg|title=Jtag context menu entries]]
+
 `Jtag search` starts the search as described [here](Search-file-syntax#Executing-a-search).
 `Show on map` checks all files described in the current jtag file for GPS-information and presents the result on a map.
 An internet connection is required for this feature as well as enabled JavaScript.
@@ -43,9 +46,11 @@ This function may be useful for identifying "duplicate" tags (spelling mistakes,
 ## Folding
 
 File entries in a jtag file can be folded, i.e. only the first line of an entry is shown, the remaining ones are hidden.
-A minus-icon left of the file entry indicates that lines can be hidden by clicking on the icon.
+A minus-icon left ([[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/editor_fold_minus.jpg|title=folding: collapse]]) of the file entry indicates that lines can be hidden by clicking on the icon.
 A plus-icon left of the file entry indicates that lines are hidden and can be revealed by clicking on the icon.
 Hovering over the plus-icon will show the complete entry in a popup.
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/editor_fold_plus.jpg|title=folding: expand and hover]]
 
 On the [Jtag preference page](Preference-page) you can specify whether file entries should be folded by default when opening a file.
 When first editing the files this may not be wanted, but later when searching rather than catagorizing, hiding the details may be more convenient.

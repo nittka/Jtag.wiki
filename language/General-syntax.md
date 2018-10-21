@@ -18,9 +18,11 @@ or an entire category definition (temporarily).
 //TODO this is a special comment which causes an entry in the task view to be created
 ```
 
-Comments starting with `TODO` show up in the task view, which you can open via `Window`->`Show View`->`Tasks`.
+Comments starting with `TODO` show up in the task view, which you can open via `Window`->`Show View`->`Tasks` (Xtext 2.6 and greater).
 This would be another way for you to mark locations where something needs to be done.
 Double-clicking the task entries opens the corresponding file.
+
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/language/task_marker.jpg|title=TODOs in Tasks view]]
 
 Comments are usually highlighted in a lightish green.
 Keywords like `categoriesFor`, `folder` or `search` are used for structuring the file.
@@ -32,4 +34,4 @@ You can change the colors and fonts on the [Jtag preference page](Preference-pag
 At any point in a jtag file you may invoke [code completion](Code-completion) by pressing `ctrl-space`.
 Depending on the context you get several proposals of how to go on or what input is expected next.
 
-TODO screenshot
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/language/codecompletion.jpg|title=code completion]]
