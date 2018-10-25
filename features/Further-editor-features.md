@@ -62,3 +62,4 @@ Popups with additional information may be shown when moving the mouse cursor ove
 Hovering over a file name will show a small preview of the image (if possible).
 Hovering over a category type or category name will show the additional description text you provided in the definition file.
 For a category potential parent categories are shown as well.
+Hovering over any text with error marker will show the error message.

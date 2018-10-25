@@ -14,6 +14,4 @@
   * [Validation](Validation)
   * [Preference page](Preference-page)
   * [Further Editor features](Further-editor-features)
-* Tips and Tricks
-  * [Jtag usage](Jtag-usage-hints)
-  * [Eclipse](Eclipse-usage-hints)
+* [Tips and Tricks](Jtag-usage-hints)
