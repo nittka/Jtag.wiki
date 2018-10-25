@@ -1,5 +1,5 @@
-The documentation is far from finished.
-In order to indicate which topics will be covered, I will prepare the pages and their structure and insert TODOs — as a reminder for me and a hint that something is definitely missing for you.
+The documentation is not finished.
+The structure of the pages is prepared and TODOs are inserted — as a reminder for me and a hint that something is definitely missing for you.
 
 I intend to keep the Wiki in synch with the latest released version **only**.
 Removed features or obsolete syntax will not be kept documented, so make sure you have the latest Jtag version installed (currently 1.0.2).
@@ -12,6 +12,7 @@ Why do I spend time on creating a system for tagging images when there are so ma
   * With your favourite version control system, you can keep a history of the changes you made. Comparing versions is so much easier than with proprietary formats.
   * I like [Xtext](https://www.eclipse.org/Xtext/) and was involved in quite a number of Xtext-based projects.
 * Like many others, I have collected a number of photos over the years. (Unlike many others, not so many, though.) So far the only structure they had was the folder structure.
+* I don't want them in the cloud.
 * I want to be able to search for photos with non-trivial queries.
 * I did not look at any of the existing software.
 * It's a good exercise and contains code samples for features that could be reused in other Xtext related projects.
