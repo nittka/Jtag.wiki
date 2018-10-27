@@ -18,7 +18,7 @@ or an entire category definition (temporarily).
 //TODO this is a special comment which causes an entry in the task view to be created
 ```
 
-Comments starting with `TODO` show up in the task view, which you can open via `Window`->`Show View`->`Tasks` (Xtext 2.6 and later).
+Comments starting with `TODO` show up in the task view, which you can open via `Window`->`Show View`->`Tasks`.
 This would be another way for you to mark locations where something needs to be done.
 Double-clicking the task entries opens the corresponding file.
 

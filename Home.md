@@ -1,8 +1,7 @@
-The documentation is not finished.
-The structure of the pages is prepared and TODOs are inserted — as a reminder for me and a hint that something is definitely missing for you.
-
 I intend to keep the Wiki in synch with the latest released version **only**.
-Removed features or obsolete syntax will not be kept documented, so make sure you have the latest Jtag version installed (currently 1.0.2).
+Removed features or obsolete syntax will not be kept documented, so make sure you have the latest Jtag version installed (currently 1.0.3).
+
+Unfinished parts of the documentation are marked with TODOs — as a reminder for me and a hint that something is definitely missing for you.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/full_screenshot.jpg|title=Jtag in action]]
 

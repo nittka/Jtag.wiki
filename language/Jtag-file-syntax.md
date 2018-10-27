@@ -54,6 +54,10 @@ funny.png "me with odd socks".
 PIC_7243.jpg 2001-03-11 "My 10th birthday".
 ```
 
+Note that while editing a file entry, the corresponding image is shown in the [Jtag Image View](Jtag-Image-View).
+In order to see more details, you can maximize the preview temporarily by pressing `shift-ctrl-m`.
+With the same keys you restore the previous size without having changed the cursor position in the editor.
+
 # Categories
 
 After file name, optional date and title, you enumerate the categories describing the image best.

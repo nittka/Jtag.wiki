@@ -36,3 +36,22 @@ The `New jtag file` wizard is useful because it creates initial description entr
 On an arbitrary selection in the navigator you can invoke the `Show on map` command from the context menu.
 It will check all selected images and images within selected folders for GPS information and open a browser showing a map with markers where the pictures where taken.
 An internet connection is required for this feature as well as enabled JavaScript.
+# File operations
+
+By default, file operations on non-jtag files are restricted.
+Trying to move or delete a folder or image file will fail with an error message.
+This feature prevents accidentally dragging files or folders to another location — Jtag is primarily intended for describing the files, not for file management.
+Creating, moving and deleting jtag-files is not restricted.
+
+You can turn off this safety feature on the [Jtag preference page](Preference-page#root-page).
+If you execute file management operations outside Eclipse.
+Be sure to refresh the project afterwards (`F5` on the project or project context menu choosing `Refresh`).
+You can also execute all operations in the standard navigator (menu `Window`->`Show View`, select `Navigator`).
+
+# Decorators
+
+File and folder icons in the Navigator view are decorated with problem markers in the bottom left corner in case errors exists.
+In addition, Jtag adds a warning marker in the top right corner for folders that contain no jtag file.
+This is done for projects recognized as Jtag projects (a project containing a jtag file in the project root folder).
+You can disable these decorations in Eclipse's default label decorations preference page — `Window`->`Preferences` in the entry `General`->`Appearance`->`Label Decorations`.
+The list of decorations contains a toggle for `Jtag file missing`.

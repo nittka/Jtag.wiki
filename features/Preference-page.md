@@ -5,16 +5,31 @@ It will open the same dialog but already filter the tree.
 
 # Root page
 
-The Jtag preference root page contains three toggles.
+The Jtag preference root page contains five toggles.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/preference_root.jpg|title=Jtag preference page]]
 
-The first controls whether file entries are folded on opening a jtag file.
-The second causes a web browser to open when executing the Jtag search.
+## Jtag Editor
+
+The first toggle controls whether file entries are folded on opening a jtag file.
+Only the first line (including file name) is shown.
+A second toggle allows showing a sub-entry for ignored files in the Outline view.
+This is useful if you used ignore patterns with wildcards.
+The outline is updated whenever the file content changes (with every change in the editor).
+This is why you should activate this feature only if you have finished describing the folder content.
+After changing the value, you may need to re-open the editor for the change to take effect.
+
+## Jtag Search
+
+One option causes a web browser to open when executing the Jtag search.
 All the search result images will be presented, giving a quick overview.
 
-When the third opton is selected, the search results of the Jtag search will be checked for GPS-information and those with location information will be rendered on a map.
+If the other option is enabled, the search results of the Jtag search will be checked for GPS-information and those with location information will be rendered on a map.
 An internet connection is required for this feature as well as enabled JavaScript.
+
+## Jtag Navigator
+
+In order to prevent unintended file operations (like deleting or moving images) in the Jtag Navigator, you can enable the corresponding option.
 
 # Syntax Coloring
 
