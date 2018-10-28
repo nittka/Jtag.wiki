@@ -8,7 +8,7 @@ If you execute a regular Eclipse file search (e.g. for the file name), there wil
 Note that Jtag's text search includes the file name.
 
 You will find the view most helpful when categorizing your images.
-Usually, you will create the Jtag file for a folder using the [New Jtag file wizard](Jtag-Navigator#new-file-wizards) which prepares  entries for all the files in the folder.
+Usually, you will create the Jtag file for a folder using the [New Jtag file wizard](Jtag-Navigator#new-file-wizards) which prepares file entries for all the images in the folder.
 If you edit an entry, the corresponding image is shown, so you can see what you need to describe.
 The image is scaled to the view's size, but there is no zoom-function.
 If the image is too small and you don't see the necessary details you can (temporarily) maximize the view size by selecting the view and pressing `ctrl-m`.

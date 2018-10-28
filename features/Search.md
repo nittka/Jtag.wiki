@@ -8,14 +8,14 @@ These cause assigned categories to match if they are above or below the category
 ```
 search category person:parents orBelow
 ```
-Without the modifier, only files with the category `parents` will be found.
+Without the modifier, only file entries with the category `parents` will be found.
 Those with `mom` or `dad` would not match, with the modifier they match because the two are sub-categories of `parents`.
 
 ```
 search category person:son orAbove
 ```
-Without the modifier, only files with the category `son` will be found.
-With the modifier, files with the category `children` will be found as well, because `son` is a sub-category of `children`.
+Without the modifier, only file entries with the category `son` will be found.
+With the modifier, file entries with the category `children` will be found as well, because `son` is a sub-category of `children`.
 
 The nesting may be deeper, both modifiers apply to the full tree, not just the next level up or down.
 

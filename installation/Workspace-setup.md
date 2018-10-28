@@ -51,9 +51,9 @@ Below the editor area on the left, you find the [Jtag Image View](Jtag-Image-Vie
 On the right the Outline and the Problems view are opened.
 
 The Outline view contains a tree structure of the jtag file currently edited.
-For the definition it is the tree of categories, for a regular jtag file a list of the files, and for a search file the list of searches.
+For the definition file it is the tree of categories, for a regular jtag file a list of the described images, and for a search file the list of searches.
 
-The Problems view lists errors found in jtag files, e.g. if you used an undefined category, or if files in a folder have do description.
-Double-clicking on an entry in the list will open the file containing the error.
+The Problems view lists errors found in jtag files, e.g. if you used an undefined category, or if images in a folder have do description.
+Double-clicking on an entry in the list will open the jtag file containing the error.
 
 If you accidentally closed a view and want to restore the orignial perspective layout, right-click on the perspective name in the top-right corner and choose `Reset` or open the `Window` menu and choose `Perspective`->`Reset Perspective`.

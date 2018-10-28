@@ -1,12 +1,12 @@
 There must be exactly one definition file.
 I recommend placing it in the project root.
-It contains the definitions of the categories you want to assign to your photos.
+It contains the definitions of the categories you want to assign to your images.
 
 The remarks regarding the [general syntax](General-syntax) apply.
 
 # Category definitions
 
-Categories and tags are two ways for adding searchable labels to a file.
+Categories and tags are two ways for adding searchable labels to an image.
 Whereas tags are more or less arbitrary words, categories have to be defined first.
 You will get an error if the category is unknown.
 A simple categories definition looks as follows:
@@ -16,7 +16,7 @@ categoriesFor occasion {
 }
 ```
 
-`occasion` is the category type —  with respect to what characteristic do want to classify files.
+`occasion` is the category type —  with respect to what characteristic do want to classify images.
 `birthday` and `vacation` are the categories.
 
 Category types and categories have a restricted syntax.
@@ -60,7 +60,7 @@ categoriesFor status "work status of categorization" {
 }
 ```
 
-Before starting to go through your photos and entering the metadata in earnest, you should ask yourself which category types you will need.
+Before starting to go through your images and entering the metadata in earnest, you should ask yourself which category types you will need.
 What are the things you will most likely be searching for, later?
 
 ## Category uniqueness

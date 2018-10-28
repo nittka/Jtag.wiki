@@ -22,11 +22,11 @@ Categories have more structure, tags are very flexible.
 It is hard to recommend when to use which.
 If there is something in the image for which there is no suitable category type, yet, use a tag.
 Using the `Copy used Tags` function, you can later see which tags you used how often.
-If there is a tag with heavy usage, you may think about turning it into a category (type) and use the search feature for finding, opening and modifying the file descriptions using that tag.
+If there is a tag with heavy usage, you may think about turning it into a category (type) and use the search feature for finding, opening and modifying the file entries using that tag.
 
 You can use tags for *come back later* markers.
 Rather than thinking to long about a single image, mark it as not finished and quickly process the remaining 400.
-`quickfix` and `noDate` are such tags added by Jtag for automatically created entries and files for which no date could be determined.
+`quickfix` and `noDate` are such tags added by Jtag for automatically created entries and images for which no date could be determined.
 They indicate that there is still something to do.
 
 ## Title vs Description
@@ -44,12 +44,12 @@ You can then use the browser's `save as`-function to save the html file along wi
 # Stable folders
 
 I recommend aiming at stable folders, i.e. folders whose content (image files) will not change, anymore.
-Adding sub-folders is no problem as they need their own jtag-file.
-The advantage of stable folders is that at some point the corrensponding jtag-file will be stable as well.
+Adding sub-folders is no problem as they need their own jtag file.
+The advantage of stable folders is that at some point the corrensponding jtag file will be stable as well.
 
-If files are permanently added, maintaining the folder ignores will become harder.
-You will need to enumerate every single file to ignore.
-For stable folders you can use `ignore: "*.*"` to say that all files that have no description need none.
+If images are permanently added, maintaining the folder ignores will become harder.
+You will need to enumerate every single image to ignore.
+For stable folders you can use `ignore: "*.*"` to say that all images without file entry need none.
 
 There are simple methods ensuring stable folders
 

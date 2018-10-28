@@ -8,9 +8,9 @@ So if the cursor is located on a category (type) name in a Jtag (or search) file
 
 When referencing a named search (`reuse aSeach`) pressing `F3` on the name will navigate to where the search is defined.
 
-When located on a file name in the Jtag file, `F3` causes to the corresponding file to be opened.
+When located on a file name in the Jtag file, `F3` causes to the corresponding file entry to be opened.
 Depending on the current configuration the internal or external editor is opened.
-I recommend defining your favourite editor for the file extensions of the files you describe.
+I recommend defining your favourite editor for the file extensions of the images you describe.
 To do so, you can select a file in the [Jtag Navigator](Jtag-Navigator), open the context menu and select `Open With` and the `Other`.
 This opens a dialog for selecting an internal or external editor.
 At the bottom you can select a checkbox telling Eclipse to use this editor for all files with this file extension.
@@ -34,7 +34,7 @@ There are three entries that are specific to Jtag.
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/editor_contextmenu.jpg|title=Jtag context menu entries]]
 
 `Jtag search` starts the search as described [here](Search-file-syntax#Executing-a-search).
-`Show on map` checks all files described in the current jtag file for GPS-information and presents the result on a map.
+`Show on map` checks all the images described in the current jtag file for GPS-information and presents the result on a map.
 An internet connection is required for this feature as well as enabled JavaScript.
 
 `Copy used tags` copies all used tags and the usage count to the clipboard.
@@ -52,8 +52,8 @@ Hovering over the plus-icon will show the complete entry in a popup.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/editor_fold_plus.jpg|title=folding: expand and hover]]
 
-On the [Jtag preference page](Preference-page) you can specify whether file entries should be folded by default when opening a file.
-When first editing the files this may not be wanted, but later when searching rather than catagorizing, hiding the details may be more convenient.
+On the [Jtag preference page](Preference-page) you can specify whether file entries should be folded by default when opening a jtag file.
+When first editing the jtag files this may not be wanted, but later when searching rather than catagorizing, hiding the details may be more convenient.
 
 ## Hover
 

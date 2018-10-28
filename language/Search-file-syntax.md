@@ -12,7 +12,7 @@ At this point, only the basic search syntax will be presented.
 More information and examples will follow [later](Search).
 
 Each search starts with the keyword `seach`.
-A simple search for files tagged with "boring" will look as follows.
+A simple search for images tagged with "boring" will look as follows.
 ```
 search tag boring
 ```
@@ -52,7 +52,7 @@ This search would be matched by an image if a) it does not have the category dad
 
 ## Category search
 
-When describing a file, you can assign many categories at once.
+When describing an image, you can assign many categories at once.
 A basic search is restricted to a single category (should the comma separated list mean that all categories or that at least one must apply?).
 Of course you can combine category searches.
 
@@ -140,4 +140,4 @@ This should open the root page, where you can uncheck the option `open browser f
 
 The search results are grouped by jtag file (i.e. by folder).
 When selecting an entry the corresponding image is shown in the [Jtag Image View](Jtag-Image-View) if possible.
-Double-clicking on an entry opens the file at the point where the image is described.
+Double-clicking on an entry opens the jtag file at the point where the image is described.

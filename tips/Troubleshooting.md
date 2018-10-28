@@ -22,7 +22,8 @@ Only if the Search view is opened, a search is started at all.
 
 * Make sure the search file does not contain any errors.
 * Check that the `Jtag Search` entry in the context menu is enabled.
-* Create a dummy search file (using the New Jtag search file wizard from the Navigator context menu). The file created is syntactically valid and contains a quickfix search which is executable.
+* Create a dummy search file (using the New Jtag search file wizard from the Navigator context menu).
+The file created is syntactically valid and contains a quickfix search which is executable.
 
 If you execute the last search in a search file and the cursor is located at the very end of the search (which is also the file end), an error message is shown that there might be syntax errors (although there are none).
 Simply add an empty line at the end of the file or move the cursor *into* the search.

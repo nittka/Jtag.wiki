@@ -24,13 +24,13 @@ A proposal is actually applied by double-clicking an entry or selecting one (mou
 The following elements are proposed
 
 * keywords
-* category type names (in file definitions and searches)
+* category type names (in image descriptions and searches)
 * categories if the type is already fixed
-* already used tags (in file definitions and searches)
-* the file date as described above
-* ignore patterns for a folder are proposed based on the files that do not have a description yet
+* already used tags (in image descriptions and searches)
+* the image date as described above
+* ignore patterns for a folder are proposed based on the images that do not have a description yet
 
-For files that do not have a description the file name is proposed as well, but using the quickfix on the folder is recommended, because then a complete entry (including date and todo-tag) is created.
+For images without a file entry the file name is proposed as well, but using the quickfix on the folder is recommended, because then a complete entry (including date and todo-tag) is created.
 
 # Templates
 
@@ -48,7 +48,7 @@ If the same template's name was (changed to) `ducks`, invoking code completion a
 Applying the proposal would replace `du` with the actual template content.
 This is why it may make sense to use a template name that differs from the template content — removing other proposal options for faster access to the template proposal.
 
-A(nother) very simple example is the description string for a file.
+A(nother) very simple example is the description string for an image.
 Syntactically, it is the keyword description followed by a white space (which is optional actually, but it improves readability) and opening double quotes, then the actual description and finally closing double quotes.
 
 ```

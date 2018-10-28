@@ -1,4 +1,4 @@
-The file extension `jtag` indicates the file contains relevant information — category definitions, file descriptions or searches.
+The file extension `jtag` indicates the file contains relevant information — category definitions, image descriptions or searches.
 By default the `Jtag` editor is associated with files having this extension.
 The editor comes with all the Xtext goodies — syntax highlighting, code completion, validation, outline view etc.
 
@@ -11,7 +11,7 @@ In all those files you can write comments which are ignored during processing.
 /* This is a multi-line comment.
 It can be used for longer comments.
 
-Or maybe you want to disable many file descriptions 
+Or maybe you want to disable many file entries 
 or an entire category definition (temporarily).
 */
 
@@ -28,7 +28,7 @@ Comments are usually highlighted in a lightish green.
 Keywords like `categoriesFor`, `folder` or `search` are used for structuring the file.
 They are highlighed as well (red-brown).
 Strings which may contain arbitrary characters are surrounded by double quotes and are generally highlighted blue.
-They are used for file titles and descriptions.
+They are used for image titles and descriptions.
 You can change the colors and fonts on the [Jtag preference page](Preference-page#syntax-coloring).
 
 At any point in a jtag file you may invoke [code completion](Code-completion) by pressing `ctrl-space`.
