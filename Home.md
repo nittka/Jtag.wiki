@@ -4,6 +4,8 @@ The structure of the pages is prepared and TODOs are inserted — as a reminder 
 I intend to keep the Wiki in synch with the latest released version **only**.
 Removed features or obsolete syntax will not be kept documented, so make sure you have the latest Jtag version installed (currently 1.0.2).
 
+[[https://raw.githubusercontent.com/wiki/nittka/Jtag/full_screenshot.jpg|title=Jtag in action]]
+
 # Why
 
 Why do I spend time on creating a system for tagging images when there are so many existing ones?
