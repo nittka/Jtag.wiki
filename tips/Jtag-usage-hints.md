@@ -31,7 +31,11 @@ They indicate that there is still something to do.
 
 ## Title vs Description
 
-The two are more or less redundant as (sub-string) text search will check both of them.
+The two are more or less redundant with respect to the Jtag text search.
+Both will be checked by this sub-string search.
+However, the title is shown in the outline view.
+This may allow you to find a picture within a jtag file by browsing through the titles in the outline.
+When using the quick outline (invoke `ctrl-o` in the editor) you can even filter more quickly by starting to type part of the title.
 As the name suggests, make a title very short, the description may be longer.
 
 ## Saving a search result
