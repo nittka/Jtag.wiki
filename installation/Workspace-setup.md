@@ -42,18 +42,18 @@ It contains the views, you will most likely be needing.
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/perspective.jpg|title=Jtag perspective]]
 
 On the left, you find the [Jtag Navigator](Jtag-Navigator) which is a tree view of your images project. 
-Use it for opening and closing folders, opening files, creating new jtag files etc.
+Use it for opening and closing folders, opening files, creating new Jtag files etc.
 
 The top right is the editor area.
-If you open a [jtag file](Jtag-file-syntax) (e.g. by double-clicking it in the Jtag Navigator), the file will be opened here for editing.
+If you open a [Jtag file](Jtag-file-syntax) (e.g. by double-clicking it in the Jtag Navigator), the file will be opened here for editing.
 
 Below the editor area on the left, you find the [Jtag Image View](Jtag-Image-View) which will show an image whenever one is selected.
 On the right the Outline and the Problems view are opened.
 
-The Outline view contains a tree structure of the jtag file currently edited.
-For the definition file it is the tree of categories, for a regular jtag file a list of the described images, and for a search file the list of searches.
+The Outline view contains a tree structure of the Jtag file currently edited.
+For the definition file it is the tree of categories, for a regular Jtag file a list of the described images, and for a search file the list of searches.
 
-The Problems view lists errors found in jtag files, e.g. if you used an undefined category, or if images in a folder have do description.
-Double-clicking on an entry in the list will open the jtag file containing the error.
+The Problems view lists errors found in Jtag files, e.g. if you used an undefined category, or if images in a folder have do description.
+Double-clicking on an entry in the list will open the Jtag file containing the error.
 
 If you accidentally closed a view and want to restore the orignial perspective layout, right-click on the perspective name in the top-right corner and choose `Reset` or open the `Window` menu and choose `Perspective`->`Reset Perspective`.

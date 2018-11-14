@@ -31,7 +31,7 @@ Strings which may contain arbitrary characters are surrounded by double quotes a
 They are used for image titles and descriptions.
 You can change the colors and fonts on the [Jtag preference page](Preference-page#syntax-coloring).
 
-At any point in a jtag file you may invoke [code completion](Code-completion) by pressing `ctrl-space`.
+At any point in a Jtag file you may invoke [code completion](Code-completion) by pressing `ctrl-space`.
 Depending on the context you get several proposals of how to go on or what input is expected next.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/language/codecompletion.jpg|title=code completion]]

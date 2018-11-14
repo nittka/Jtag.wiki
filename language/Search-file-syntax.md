@@ -138,6 +138,6 @@ You can turn off this feature on the [Jtag preference page](Preference-page#root
 Right-click in the Jtag editor, choose `Preferences...`.
 This should open the root page, where you can uncheck the option `open browser for Jtag search results`.
 
-The search results are grouped by jtag file (i.e. by folder).
+The search results are grouped by Jtag file (i.e. by folder).
 When selecting an entry the corresponding image is shown in the [Jtag Image View](Jtag-Image-View) if possible.
-Double-clicking on an entry opens the jtag file at the point where the image is described.
+Double-clicking on an entry opens the Jtag file at the point where the image is described.

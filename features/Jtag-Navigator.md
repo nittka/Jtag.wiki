@@ -17,7 +17,7 @@ This may help you to identify folders which do not have a description, yet.
 
 
 In the `Content` tab you can toggle `Sort: jtag files first`.
-When this option is activated, the folder content is sorted as follows: subfolders first, then jtag files, then the rest.
+When this option is activated, the folder content is sorted as follows: subfolders first, then Jtag files, then the rest.
 Sorting within the categories is by name.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/navigator_content.JPG|title=Jtag navigator sorting]]
@@ -26,7 +26,7 @@ You can use the default features of closing projects and hiding closed projects 
 
 # New file wizards
 
-When a single folder is selected, the `New` entry in the context menu will contain short cuts for creating a jtag and a jtag search file.
+When a single folder is selected, the `New` entry in the context menu will contain short cuts for creating a Jtag and a Jtag search file.
 The `New jtag file` wizard is useful because it creates initial description entries for all images within the folder (including the date a picture was taken in case the information is available).
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/features/newFileWizard.jpg|title=new file wizard]]
@@ -51,7 +51,7 @@ You can also execute all operations in the standard navigator (menu `Window`->`S
 # Decorators
 
 File and folder icons in the Navigator view are decorated with problem markers in the bottom left corner in case errors exists.
-In addition, Jtag adds a warning marker in the top right corner for folders that contain no jtag file.
-This is done for projects recognized as Jtag projects (a project containing a jtag file in the project root folder).
+In addition, Jtag adds a warning marker in the top right corner for folders that contain no Jtag file.
+This is done for projects recognized as Jtag projects (a project containing a Jtag file in the project root folder).
 You can disable these decorations in Eclipse's default label decorations preference page — `Window`->`Preferences` in the entry `General`->`Appearance`->`Label Decorations`.
 The list of decorations contains a toggle for `Jtag file missing`.

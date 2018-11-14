@@ -8,12 +8,12 @@ If something is not working (anymore), check the following.
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/tips/build.jpg|title=automatic build]]
 
 * Clean the Jtag project (menu `Project`->`Clean...`, chose the Jtag project).
-* Open a jtag file.
+* Open a Jtag file.
   * If you are asked if you want the Xtext nature to be added, choose `Yes`
   * syntax coloring must work
   * code completion at the very beginning of the file must propose something
 
-If this is not the case, open the context menu for the jtag file (right-click in the navigator), choose `Open With` and make sure to use the Jtag Editor.
+If this is not the case, open the context menu for the Jtag file (right-click in the navigator), choose `Open With` and make sure to use the Jtag Editor.
 
 # Search seems not to work
 

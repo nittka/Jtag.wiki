@@ -11,7 +11,7 @@ The Jtag preference root page contains five toggles.
 
 ## Jtag Editor
 
-The first toggle controls whether file entries are folded on opening a jtag file.
+The first toggle controls whether file entries are folded on opening a Jtag file.
 Only the first line (including file name) is shown.
 A second toggle allows showing a sub-entry for ignored files in the Outline view.
 This is useful if you used ignore patterns with wildcards.
@@ -33,7 +33,7 @@ In order to prevent unintended file operations (like deleting or moving images) 
 
 # Syntax Coloring
 
-On this page you can define the styling different syntactic elements of the jtag files.
+On this page you can define the styling different syntactic elements of the Jtag files.
 The most interesing will be Comment, Date, Filename, Keyword, String.
 
 # Templates

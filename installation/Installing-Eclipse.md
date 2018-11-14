@@ -15,7 +15,7 @@ The simplest way to use Jtag is installing it via the [Eclipse Installer](https:
 * download it
 * start it
 * switch to the advanced mode (in the menu in the top right corner [[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/advanced_mode_menu.JPG|title=Eclipse Installer menu]])
-* choose any Product you like (Eclipse Platform will do, but Eclipse Standard may be better, if you want Git for versioning your jtag files)
+* choose any Product you like (Eclipse Platform will do, but Eclipse Standard may be better, if you want Git for versioning your Jtag files)
 * go to the next page (Projects)
 * add a user project by clicking on the green plus in the top right ([[https://raw.githubusercontent.com/wiki/nittka/Jtag/installation/oomph_add_project.JPG|title=add project]])
 * Select the `Gihub Projects` catalog and copy the following into the field `Resource URIs`: [https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup](https://raw.githubusercontent.com/nittka/Jtag/master/JtagUser.setup) and click `OK`.

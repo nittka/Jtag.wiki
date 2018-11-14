@@ -34,7 +34,7 @@ They indicate that there is still something to do.
 The two are more or less redundant with respect to the Jtag text search.
 Both will be checked by this sub-string search.
 However, the title is shown in the outline view.
-This may allow you to find a picture within a jtag file by browsing through the titles in the outline.
+This may allow you to find a picture within a Jtag file by browsing through the titles in the outline.
 When using the quick outline (invoke `ctrl-o` in the editor) you can even filter more quickly by starting to type part of the title.
 The selected image will also be shown in the [Jtag Image View](Jtag-Image-View) 
 As the name suggests, make a title very short, the description may be longer.
@@ -49,8 +49,8 @@ You can then use the browser's `save as`-function to save the html file along wi
 # Stable folders
 
 I recommend aiming at stable folders, i.e. folders whose content (image files) will not change, anymore.
-Adding sub-folders is no problem as they need their own jtag file.
-The advantage of stable folders is that at some point the corrensponding jtag file will be stable as well.
+Adding sub-folders is no problem as they need their own Jtag file.
+The advantage of stable folders is that at some point the corrensponding Jtag file will be stable as well.
 
 If images are permanently added, maintaining the folder ignores will become harder.
 You will need to enumerate every single image to ignore.

@@ -22,7 +22,7 @@ Why do I spend time on creating a system for tagging images when there are so ma
 
 In the documentation I will always use the words **image** and **images** when refering to any type of file to be described.
 In fact, Jtag does not care for the file type.
-**Describing** refers to adding any type of metadata in a jtag file and **file entry** to the section in a jtag file which contains all the metadata for the corresponding image.
+**Describing** refers to adding any type of metadata in a Jtag file and **file entry** to the section in a Jtag file which contains all the metadata for the corresponding image.
 
 I keep all my images in a single folder (with a sub-folder structure of course).
 This makes backups so much easier.
