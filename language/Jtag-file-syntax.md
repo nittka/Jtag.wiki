@@ -1,4 +1,4 @@
-For each folder you can define a Jtag file which holds the data for all the images directly located in that folder.
+For each folder, you can define a Jtag file which holds the data for all the images directly located in that folder.
 Subfolders need their own Jtag file.
 To create such a file, you select the folder in the [Jtag Navigator](Jtag-Navigator#new-file-wizards), open the context menu (right-click) and choose `New`->`Jtag file`.
 This will open a dialog suggesting a name for the file, which you may alter.
@@ -6,7 +6,7 @@ After clicking `Finish` the file is created and opened for editing.
 
 The wizard will prepare minimal entries for all images in the folder.
 All of them will have the `quickfix` tag.
-This will help you find file entries which you have not edited, yet.
+This will help you find file entries which you have not edited yet.
 Once you are done with a description, simply remove the tag.
 
 The wizard will also try to determine the date from exif-data.
@@ -16,7 +16,7 @@ If you did so or do not want or need a date for the image, simply remove the tag
 
 The remarks regarding the [general syntax](General-syntax) apply.
 
-# Simple file entry
+# Simple File Entry
 
 Each Jtag file starts with a header.
 The keyword `folder` is followed by a short description of the folder content in double quotes.
@@ -26,7 +26,7 @@ The minimal entry for a single image is the file name.
 A full stop marks the end of each file entry.
 If a file name contains non-standard characters, simply put it in double quotes.
 If the entries are prepared by the new file wizard, or a quickfix, this should automatically be done.
-An `mismatched input` error at a file name position hints that you need to put it in double quotes.
+A `mismatched input` error at a file name position hints that you need to put it in double quotes.
 ```
 folder "birthday party 2014"
 
@@ -34,14 +34,14 @@ IMG_9924.jpg.
 "strange file name (5).jpg".
 ```
 
-All the other meta data is optional:
+All the other metadata is optional:
 * date (format: yyyy-MM-dd)
 * title (short)
 * categories
 * tags
 * description (longer)
 
-But the more data you provide, the more can be searched for.
+The more data you provide, the more can be searched for.
 Searching the file name with text search only will not be rewarding.
 
 ```
@@ -56,7 +56,7 @@ PIC_7243.jpg 2001-03-11 "My 10th birthday".
 
 Note that while editing a file entry, the corresponding image is shown in the [Jtag Image View](Jtag-Image-View).
 In order to see more details, you can maximize the preview temporarily by pressing `shift-ctrl-m`.
-With the same keys you restore the previous size without having changed the cursor position in the editor.
+Use the same keys to restore the previous size without changing the cursor position in the editor.
 
 # Categories
 
@@ -88,7 +88,7 @@ tags: someTag, someOtherTag
 
 Tags are case sensitive and have a restricted syntax (basically ascii letters).
 You can assign several tags.
-As categories they are separated by comma.
+Like categories, they are separated by comma.
 
 A full image description entry may look as follows
 ```
@@ -99,8 +99,8 @@ tags: dayTrip, nature
 description "Picknick on the way back."
 .
 ```
-# Jtag file header
-As stated before, the minimal file header is `folder` followed by a brief description of the folder content — for you.
+# Jtag File Header
+As stated before, the minimal file header is `folder` followed by a brief description of the folder content — for your convenience only.
 This description is not processed anywhere else.
 
 By default, Jtag will complain if there is no description for a particular image.
@@ -113,8 +113,8 @@ folder "Greg's wedding"
 ignore: "IMG_1324.jpg", "*.txt, "*.pdf"
 ```
 
-If all images of the folder share the same tag or the same category, you can declare those globally in the folder header.
-When later searching for those categories or tags, all file entries within the folder will be found.
+If all images in a folder share the same tag or the same category, you can declare those globally in the folder header.
+When searching for those categories or tags later on, all file entries within the folder will be found.
 
 ```
 folder "Greg's wedding"

@@ -15,11 +15,11 @@ Or maybe you want to disable many file entries
 or an entire category definition (temporarily).
 */
 
-//TODO this is a special comment which causes an entry in the task view to be created
+//TODO this is a special comment which creates an entry in the task view
 ```
 
-Comments starting with `TODO` show up in the task view, which you can open via `Window`->`Show View`->`Tasks`.
-This would be another way for you to mark locations where something needs to be done.
+Comments starting with `TODO` show up in the Tasks view, which you can open via `Window`->`Show View`->`Tasks`.
+This is one way for you to mark locations where something needs to be done.
 Double-clicking the task entries opens the corresponding file.
 
 [[https://raw.githubusercontent.com/wiki/nittka/Jtag/language/task_marker.jpg|title=TODOs in Tasks view]]
@@ -27,7 +27,7 @@ Double-clicking the task entries opens the corresponding file.
 Comments are usually highlighted in a lightish green.
 Keywords like `categoriesFor`, `folder` or `search` are used for structuring the file.
 They are highlighed as well (red-brown).
-Strings which may contain arbitrary characters are surrounded by double quotes and are generally highlighted blue.
+Strings which may contain arbitrary characters are surrounded by double quotes and are generally highlighted in blue.
 They are used for image titles and descriptions.
 You can change the colors and fonts on the [Jtag preference page](Preference-page#syntax-coloring).
 

@@ -2,17 +2,17 @@ You can define one or more search files which contain the searches you can perfo
 I recommend placing them in the root folder next to the definitions file.
 To create a search file, you select the folder in the [Jtag Navigator](Jtag-Navigator), open the context menu (right-click) and choose `New`->`Jtag search file`.
 This will open a dialog suggesting a name for the file, which you may alter.
-After clicking `Finish` the file is created and opened for editing.
+After clicking `Finish`, the file is created and opened for editing.
 
 The remarks regarding the [general syntax](General-syntax) apply.
 
-# Basic search syntax
+# Basic Search Syntax
 
-At this point, only the basic search syntax will be presented.
-More information and examples will follow [later](Search).
+At this point, only the basic search syntax is presented.
+More information and examples follow [later](Search).
 
 Each search starts with the keyword `seach`.
-A simple search for images tagged with "boring" will look as follows.
+A simple search for images tagged with "boring" looks as follows
 ```
 search tag boring
 ```
@@ -29,13 +29,13 @@ search date 2017-05-?
 
 You can name a search in order to reuse it in other searches.
 Search names must be globally unique.
-Using `!` you can negate a (part of a) search. 
+Using `!`, you can negate a (part of a) search. 
 ```
 search named imagesWithoutDad
   ! category person:dad
 ```
 
-With `reuse <searchName>` you refer (and reuse) an existing search and with `&&` (and), `||` (or) you combine searches logically (`!` binding stronger than `&&` binding stronger than `||`).
+With `reuse <searchName>` you refer (and reuse) an existing search and with `&&` (and), `||` (or), you combine searches logically (`!` binding stronger than `&&` binding stronger than `||`).
 Parentheses allow you to override the binding order.
 
 ```
@@ -50,11 +50,11 @@ search
 ```
 This search would be matched by an image if a) it does not have the category dad and b) either has "at the sea" in the title or does not have the tag "boring".
 
-## Category search
+## Category Search
 
 When describing an image, you can assign many categories at once.
-A basic search is restricted to a single category (should the comma separated list mean that all categories or that at least one must apply?).
-Of course you can combine category searches.
+A basic search is restricted to a single category (it is not clear for a comma-separated list whether all categories or at least one should apply).
+But of course you can combine category searches.
 
 ```
 search category person:dad && category person:mom
@@ -62,10 +62,10 @@ search category person:dad && category person:mom
 search category person:mom || category person:son
 ```
 
-## Date search
+## Date Search
 
-One important difference to the other searches is that date searches (even if negated which is not recommended) will be matched only if the image has date information.
-If it is missing, this image will never be found by a search including a date search.
+One important difference to the other searches is that date searches (even if negated, which is not recommended) will be matched only if the image has date information.
+If the date information is missing, this image will never be found by a search including a date search.
 
 The basic date format is `yyyy-MM-dd`, but searching for exact dates (year, month and day specified) is not very helpful.
 This is why wild cards (`?`) are allowed in searches.
@@ -74,7 +74,7 @@ There are two categories of search dates:
 * without year: `?-MM-dd` (same date in any year), `?-MM-?` (month)
 
 Searches for date ranges (from-to) are allowed only for search dates of the same category.
-Border dates are always included and intervals may be open.
+The dates given are always included, and intervals may be defined by only one end.
 
 ```
 //exactly March 6th, 1993
@@ -127,9 +127,9 @@ search date from ?-12-24 to ?-12-31 || date from ?-01-01 to ?-01-06
 search date from ?-09-? to ?-03-?
 ```
 
-## Executing a search
+## Executing a Search
 
-After you have written down the search you place the cursor somewhere within the search and press `Alt-x`.
+After you have written the search, you place the cursor somewhere within the search and press `Alt-x`.
 Alternatively, you open the context menu (right-click) and choose `Jtag search`. 
 
 After executing the search, the search results are shown in the Search view.
@@ -139,5 +139,5 @@ Right-click in the Jtag editor, choose `Preferences...`.
 This should open the root page, where you can uncheck the option `open browser for Jtag search results`.
 
 The search results are grouped by Jtag file (i.e. by folder).
-When selecting an entry the corresponding image is shown in the [Jtag Image View](Jtag-Image-View) if possible.
+When you select an entry, the corresponding image is shown in the [Jtag Image View](Jtag-Image-View) if possible.
 Double-clicking on an entry opens the Jtag file at the point where the image is described.
