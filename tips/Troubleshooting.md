@@ -15,6 +15,10 @@ If something is not working (anymore), check the following.
 
 If this is not the case, open the context menu for the Jtag file (right-click in the navigator), choose `Open With` and make sure to use the Jtag Editor.
 
+If images are missing in a folder or visible although they do not exist anymore, refresh the Jtag project.
+To do so, select it in the [Jtag Navigator] and press `F5` or select `Refresh` in the project's context menu.
+You can configure an automatic workspace refresh starting Eclipse in the preferences: `Window`->`Preferences`->`General`->`Startup and Shutdown`enabling the refresh checkbox.
+
 # Search Not Working
 
 You can check whether a search is started by closing the Search view and executing a search.

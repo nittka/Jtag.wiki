@@ -2,6 +2,10 @@ The Jtag navigator provides an overview over the project, folders and their cont
 It is the entry point for opening files for editing (double-click/Return), creating new files ([wizards](#new-file-wizards)) etc.
 If a single image is selected, a preview is shown in the [Jtag Image View](Jtag-Image-View).
 
+Changes made outside Eclipse, e.g. adding images to a folder, may not be immediately visible.
+You can force the project contents to be updated by selecting the project an pressing `F5`.
+Alternatively, open the context menu for the project by right-clicking and select `Refresh`.
+
 # Customizing Content
 
 There are two important possibilities for controlling the content of the view — filters and sorting.
